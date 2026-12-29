@@ -1,0 +1,15 @@
+const express = require('express');
+const app = express();
+app.use(express.json());
+
+const errorHandler = require('./middleware/error.middleware');
+
+
+const port = 3000;
+app.listen(port, () => {
+  console.log(`Employee API's listening on port ${port}`);
+});
+
+
+//error handler
+app.use(errorHandler);
