@@ -4,6 +4,9 @@ app.use(express.json());
 
 const errorHandler = require('./middleware/error.middleware');
 
+app.get('/', (req, res) => {
+  res.send('hii');
+});
 
 const port = 3000;
 app.listen(port, () => {
