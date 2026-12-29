@@ -7,9 +7,8 @@ const errorHandler = require('./middleware/error.middleware');
 
 const port = 3000;
 app.listen(port, () => {
-  console.log(`Employee API's listening on port ${port}`);
+  console.log(`Employee API running on http://localhost:${port}`);
 });
 
-
-//error handler
+//central error handler
 app.use(errorHandler);
